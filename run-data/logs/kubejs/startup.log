@@ -1,0 +1,7 @@
+[16:36:01] [INIT] KubeJS 2001.6.5-build.16; MC 2001 forge
+[16:36:01] [INIT] Loaded plugins:
+[16:36:01] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgePlugin
+[16:36:01] [INIT] - dev.latvian.mods.kubejs.forge.BuiltinKubeJSForgeClientPlugin
+[16:36:01] [INFO] example.js#5: Hello, World! (Loaded startup scripts)
+[16:36:01] [INFO] Loaded script startup_scripts:example.js in 0.118 s
+[16:36:01] [INFO] Loaded 1/1 KubeJS startup scripts in 0.716 s with 0 errors and 0 warnings

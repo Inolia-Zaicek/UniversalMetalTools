@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "000",
+    " 1 ",
+    " 1 "
+  ],
+  "key": {
+    "0": {
+      "tag": "forge:ingots/silver"
+    },
+    "1":{
+      "tag": "forge:rods/wooden"
+    }
+  },
+  "result": {
+    "item": "universal_metal_tools:silver_pickaxe",
+    "count": 1
+  }
+}
